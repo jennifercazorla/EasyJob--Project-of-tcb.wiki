@@ -1,1 +1,1 @@
-In this project we
+The project is meant for both companies looking to fill positions with fresh hires and job applicants. As a result, there are two ways to access EasyJob, each of which offers a special menu for a specific user.
