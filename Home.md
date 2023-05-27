@@ -1,1 +1,3 @@
 The project is meant for both companies looking to fill positions with fresh hires and job applicants. As a result, there are two ways to access EasyJob, each of which offers a special menu for a specific user.
+
+The restrictions it has are that it does not keep any data when it is closed and does not produce new csv, what we have done is that it can read data from a csv, and hence, we had some files already made with information from other accounts that were invented, but they were not updated.
