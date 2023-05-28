@@ -1,1 +1,0 @@
-Instead, for the employee the software presents a menu with alternatives how to apply to offers, which will reveal the different offers submitted to the program. In this same choice, the employee can pick whether to apply or not for each offer. Also in the employee menu there is the option to view the data of the user’s own profile. 

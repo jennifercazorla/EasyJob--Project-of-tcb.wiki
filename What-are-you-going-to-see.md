@@ -1,0 +1,5 @@
+In general, the initial window of the program allows the options to enter as an employee or as a bussiness (clicking on the corresponding buttons). Then, for each way there are the options to log in if the user belongs to the csv already made, or to register to add a new user to the program (which will only be kept in the program’s memory until it closes). 
+
+For a company, the program opens a menu in which you can upload an offer, see the details of the offers uploaded in the web and see the details of your profile. What you are going to see in information is name, location, postal code, mobile phone, email, user name and password.
+
+Instead, for the employee the software presents a menu with alternatives like how to apply to offers, which will reveal the different offers submitted to the program. In this same choice, the employee can pick whether to apply or not for each offer. Also in the employee menu there is the option to view the data of the user's own profile. The data of a employee user is name, surname, location, age, studies, working time, user name and password. 
